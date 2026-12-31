@@ -1,0 +1,18 @@
+# Large files
+*.mov
+*.avi
+
+# Audio files
+*.mp3
+*.wav
+
+# Image outputs (intermediate)
+*_v[0-9].png
+*_motion.mp4
+*_transition.mp4
+*_scene*_*.png
+*_end*.png
+
+# Intermediate video results (keep final ad and storyboard)
+assets/videos/*
+assets/images/*
